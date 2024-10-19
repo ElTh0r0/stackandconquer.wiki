@@ -10,7 +10,7 @@ StackAndConquer is a challenging tower conquest board game inspired by [Mixtour]
 Note: The **macOS** release was created automatically on a build server and is untested due to missing hardware! If you are facing any trouble, [please create an issue](https://github.com/ElTh0r0/stackandconquer/issues).
 
 ## Create CPU opponent
-**ECMAScript version:** Qt <= 5.11 supports only ECMAScript 5, so ES5 should be chosen for compatibility reasons!
+**ECMAScript version:** Qt >= 5.12 supported, which brings compatibility with ECMAScript 6 and 7!
 
 Computer opponents are scripted in a separate JavaScript file. If one wants to create his own CPU opponent, one has to put the new created **.js** file into the user folder **~/.local/share/stackandconquer/cpu/** (Linux) or into the sub folder **cpu** of the installation (Windows). After restarting the application, the script shows up inside the settings dialogue for choosing an opponent. One can use any [available script](https://github.com/ElTh0r0/stackandconquer/blob/master/data/cpu/) as a template.
 
