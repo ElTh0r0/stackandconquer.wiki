@@ -18,7 +18,6 @@ Optionally additional information, which might be helpful for creating a strong 
 * `game.getNumberOfStones()`: Array containing number of stones left for each player
 * `game.getLastMove()`: _Move_ of the previous player, if the player moved a tower. In any other case an empty array is returned
 * `game.getLegalMoves()`: List of all legal _moves_ for the current player encoded as JSON string
-* `game.getDirection()`: Current playing direction (only interesting for more than 2 players): +1 clockwise / -1 counter clockwise
 * `game.getBoardDimensionX()`: Width / number of columns of the board
 * `game.getBoardDimensionY()`: Height / number of rows of the board
 * `game.getOutside()`: Character used to define a field "outside" of the board, but within the board x * y dimension (only used for non-rectangular boards)
