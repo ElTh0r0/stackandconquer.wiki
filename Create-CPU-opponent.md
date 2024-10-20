@@ -2,7 +2,9 @@
 
 Computer opponents are scripted in a separate JavaScript file. If one wants to create his own CPU opponent, one has to put the new created **.js** file into the user folder **~/.local/share/stackandconquer/cpu/** (Linux) or into the sub folder **cpu** of the installation (Windows). After restarting the application, the script shows up inside the settings dialogue for choosing an opponent. One can use any [available script](https://github.com/ElTh0r0/stackandconquer/blob/master/data/cpu/) as a template.
 
-While the script is loaded the first time at game start, the (optional) function `initCPU()` is called, which could be used for initialization purposes. If `initCPU()` doesn't exist, the script engine of the game won't call it. The only mandatory function is `callCPU(jsonBoard)`, which is the interface between game and script and is called as soon as it is CPUs turn. The function has 1 parameter (names could be changed):
+While the script is loaded the first time at game start, the (optional) function `initCPU(empty_jsonBoard)` is called, which could be used for initialization purposes and the empty board is passed as parameter. No return value is expected. If `initCPU` doesn't exist, the script engine of the game won't call it.
+
+The only mandatory function is `callCPU(jsonBoard)`, which is the interface between game and script and is called as soon as it is CPUs turn. The function has 1 parameter (name could be changed):
 1. `jsonBoard`: Current board encoded as JSON string. It is an array including padding around the board and the board itself with the placed stones. Each field is represented as string (padding: "-", outside board only used for non rectangular boards: "#", e.g. empty field: "", tower example: "112" = stone of second player is on top).
 
 The return value of `callCPU()` is an array with size 3 and has to contain a valid _move_ (see chapter below). The game checks, if CPU is making a valid _move_ and throwing an exception in case of an invalid _move_.
