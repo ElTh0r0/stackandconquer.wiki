@@ -9,6 +9,8 @@ The only mandatory function is `callCPU(jsonBoard)`, which is the interface betw
 
 The return value of `callCPU()` is an array with size 3 and has to contain a valid _move_ (see chapter below). The game checks, if CPU is making a valid _move_ and throwing an exception in case of an invalid _move_.
 
+To provide the game with information about the opponent's strength, one can add a comment to the script file, e.g.: `// CPU strength: Very easy` (single line comment) or ` * CPU strength: Very easy` (within a multi-line comment)
+
 ### Game object
 Optionally additional information, which might be helpful for creating a strong CPU opponent, can be received through the `game` object. Following methods can be called:
 * `game.getID()`: Player ID (player #1 = 1, player #2 = 2, ...)
