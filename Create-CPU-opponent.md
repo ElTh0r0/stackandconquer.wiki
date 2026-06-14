@@ -1,6 +1,6 @@
-**ECMAScript version:** Qt >= 5.12 is supported, providing compatibility with ECMAScript 6 and 7!
+**ECMAScript version:** Qt >= 6 is supported, providing compatibility with ECMAScript 6 and 7!
 
-Computer opponents are scripted in a separate JavaScript file. If you want to create your own CPU opponent, you have to put the newly created **.js** file into the user folder **~/.local/share/stackandconquer/cpu/** (Linux) or into the sub folder **cpu** of the installation (Windows). After restarting the application, the script will appear in the settings dialogue for choosing an opponent. One can use any [available script](https://github.com/ElTh0r0/stackandconquer/blob/master/data/cpu/) as a template.
+Computer opponents are scripted in a separate JavaScript file. If you want to create your own CPU opponent, you have to put the newly created **.js** file into the user folder **~/.local/share/stackandconquer/cpu/** (Linux) or into the sub folder **cpu** of the installation (Windows). After restarting the application, the script will appear in the settings dialogue for choosing an opponent. One can use any [available script](https://codeberg.org/ElTh0r0/stackandconquer/src/branch/main/data/cpu) as a template.
 
 When the script is loaded for the first time at game start, the (optional) function `initCPU(empty_jsonBoard)` is called, which could be used for initialization purposes and the empty board is passed as a parameter. No return value is expected. If `initCPU` doesn't exist, the game's script engine will not call it.
 
@@ -13,7 +13,7 @@ To give the game information about the opponent's strength, you can add a commen
 
 ### Game object
 Optionally, the `game` object can be used to retrieve additional information that may be useful in creating a strong CPU opponent. The following methods can be called:
-* `game.getID()`: Player ID (player #1 = 1, player #2 = 2, ...)
+* `game.getID()`: Player ID (player 1 = 1, player 2 = 2, ...)
 * `game.getNumOfPlayers()`: Number of players
 * `game.getHeightToWin()`: Number of (minimum) stones to build a winning tower
 * `game.getTowersNeededToWin()`: An array containing how many towers must be conquered for each player to win the game
@@ -34,4 +34,4 @@ Additionally you can use `game.log(...)` to write messages into the StackAndConq
 * Example to move 2 stones from field 80 to field 83: [80, 2, 83]
 
 ### Board field indices (rectangular 5x5, padding 5)
-![boardindex](https://user-images.githubusercontent.com/26674558/123554625-25cee080-d781-11eb-848c-2575d514e157.png)
+![boardindex](img/boardindex.png)
