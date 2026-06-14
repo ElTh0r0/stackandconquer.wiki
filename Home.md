@@ -6,6 +6,9 @@ StackAndConquer is a challenging tower conquest board game inspired by [Mixtour]
 * [Builds for Debian, Fedora, openSUSE](http://software.opensuse.org/download.html?project=home%3AElThoro&package=stackandconquer)
 * [Arch AUR](https://aur.archlinux.org/packages/stackandconquer/)
 
+## Create CPU opponent
+Manual for creating CPU opponents can be found in [here](https://codeberg.org/ElTh0r0/stackandconquer/wiki/Create-CPU-opponent).
+
 ## Rules
 The rules are included in the game and can be opened through the menu "_Help -> Rules_". Additionally the rules can be found on the official Mixtour website:
 * [2 Players](https://spielstein.com/games/mixtour/rules)
