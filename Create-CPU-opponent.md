@@ -5,7 +5,8 @@ Computer opponents are scripted in a separate JavaScript file. If you want to cr
 When the script is loaded for the first time at game start, the (optional) function `initCPU(empty_jsonBoard)` is called, which could be used for initialization purposes and the empty board is passed as a parameter. No return value is expected. If `initCPU` doesn't exist, the game's script engine will not call it.
 
 The only mandatory function is `callCPU(jsonBoard)`, which is the interface between the game and the script and is called when it is the CPU's turn. The function has 1 parameter (the parameter name can be changed):
-1. `jsonBoard`: The current board, encoded as a JSON string. It is an array containing the padding around the board and the board itself with the placed stones. Each field is represented as string (padding: "-", outside the board, only used for non-rectangular boards: "#", e.g. empty field: "", tower example: "112" = the second player's stone is on top).
+
+- `jsonBoard`: The current board, encoded as a JSON string. It is an array containing the padding around the board and the board itself with the placed stones. Each field is represented as string (padding: "-", outside the board, only used for non-rectangular boards: "#", e.g. empty field: "", tower example: "112" = the second player's stone is on top).
 
 The return value of `callCPU()` is an array of size 3 and must to contain a valid _move_ (see chapter below). The game checks, if the CPU makes a valid _move_ and throws an exception if it doesn't.
 
