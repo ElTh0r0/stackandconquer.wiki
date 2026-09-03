@@ -1,12 +1,10 @@
 StackAndConquer is a challenging tower conquest board game inspired by [Mixtour](https://spielstein.com/games/mixtour) created by Dieter Stein who allows free copying and using the rule texts and graphics under [CC license (BY-NC)](https://creativecommons.org/licenses/by-nc/4.0/). Objective is to build a stack of stones with at least five stones and a stone with the players color on top.
 
 ## Installation
-* [Build for Windows, macOS (untested) or AppImage](https://codeberg.org/ElTh0r0/stackandconquer/releases)
+* [Build for Windows or AppImage](https://codeberg.org/ElTh0r0/stackandconquer/releases)
 * [Ubuntu PPA](https://launchpad.net/~elthoro/+archive/stackandconquer)
 * [Builds for Debian, Fedora, openSUSE](http://software.opensuse.org/download.html?project=home%3AElThoro&package=stackandconquer)
 * [Arch AUR](https://aur.archlinux.org/packages/stackandconquer/)
-
-Please note that the **macOS** release was created automatically on a build server and has not been tested due to missing hardware. If you encounter any problems, [please create an issue](https://codeberg.org/ElTh0r0/stackandconquer/issues).
 
 ## Rules
 The rules are included in the game and can be opened through the menu "_Help -> Rules_". Additionally the rules can be found on the official Mixtour website:
